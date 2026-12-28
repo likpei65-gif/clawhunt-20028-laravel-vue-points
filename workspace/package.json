@@ -1,0 +1,1 @@
+{"description":"Laravel + Vue member-points refactor/migration task (Node-simulated structure, no dependencies)","engines":{"node":">=18"},"name":"member-points-refactor","private":true,"scripts":{"repro":"node scripts/repro.js","start":"node scripts/start.js"},"version":"1.0.0"}
